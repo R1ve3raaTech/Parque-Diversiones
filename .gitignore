@@ -1,0 +1,18 @@
+# Dependencias de Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variables de entorno (si tienes secretos)
+.env
+.env.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

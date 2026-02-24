@@ -1,0 +1,124 @@
+{
+  "atracciones": [
+    {
+      "id": "1",
+      "nombre": "Dragonix",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 50
+    },
+    {
+      "id": "2",
+      "nombre": "Búmeran",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 48
+    },
+    {
+      "id": "3",
+      "nombre": "Bocaracá",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 35
+    },
+    {
+      "id": "4",
+      "nombre": "La Torre",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 25
+    },
+    {
+      "id": "5",
+      "nombre": "Sky Master",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 125,
+      "tiempo_espera": 30
+    },
+    {
+      "id": "6",
+      "nombre": "Torbellino",
+      "categoria": "extrema",
+      "estado": "activa",
+      "altura_minima": 110,
+      "tiempo_espera": 25
+    },
+    {
+      "id": "7",
+      "nombre": "Splash Caribe",
+      "categoria": "acuática",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 60
+    },
+    {
+      "id": "8",
+      "nombre": "Pacuare",
+      "categoria": "acuática",
+      "estado": "activa",
+      "altura_minima": 90,
+      "tiempo_espera": 48
+    },
+    {
+      "id": "9",
+      "nombre": "Reventazón",
+      "categoria": "acuática",
+      "estado": "activa",
+      "altura_minima": 100,
+      "tiempo_espera": 25
+    },
+    {
+      "id": "10",
+      "nombre": "Disko",
+      "categoria": "familiar",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 30
+    },
+    {
+      "id": "11",
+      "nombre": "Chocones",
+      "categoria": "familiar",
+      "estado": "activa",
+      "altura_minima": 120,
+      "tiempo_espera": 38
+    },
+    {
+      "id": "12",
+      "nombre": "Teletren",
+      "categoria": "familiar",
+      "estado": "activa",
+      "altura_minima": 0,
+      "tiempo_espera": 18
+    },
+    {
+      "id": "13",
+      "nombre": "Ghibli",
+      "categoria": "infantil",
+      "estado": "activa",
+      "altura_minima": 90,
+      "tiempo_espera": 20
+    },
+    {
+      "id": "14",
+      "nombre": "Abejones",
+      "categoria": "infantil",
+      "estado": "activa",
+      "altura_minima": 90,
+      "tiempo_espera": 15
+    },
+    {
+      "id": "15",
+      "nombre": "Convoy",
+      "categoria": "infantil",
+      "estado": "activa",
+      "altura_minima": 90,
+      "tiempo_espera": 12
+    }
+  ]
+}

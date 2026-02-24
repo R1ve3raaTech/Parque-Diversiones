@@ -1,0 +1,12 @@
+{
+    "name": "parque-diversiones-admin",
+    "version": "1.0.0",
+    "description": "Módulo web para gestionar la información de las atracciones del parque",
+    "main": "index.html",
+    "scripts": {
+        "start": "json-server --watch db.json --port 3000 --static public"
+    },
+    "dependencies": {
+        "json-server": "^0.17.4"
+    }
+}

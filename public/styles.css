@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ── Paleta del Logo: Parque Diversiones ── */
+:root {
+    --morado: #3730a3;
+    /* fondo logo */
+    --morado-l: #4f46e5;
+    /* hover / acento */
+    --naranja: #f97316;
+    /* estrella naranja */
+    --azul: #60a5fa;
+    /* estrella azul */
+    --rosa: #f472b6;
+    /* estrella rosa */
+    --amarillo: #fbbf24;
+    /* estrella amarilla */
+
+    --success: #10b981;
+    --danger: #ef4444;
+
+    --bg: #f0f0f8;
+    /* lila muy suave */
+    --card: #ffffff;
+    --text: #1e1b4b;
+    /* morado oscuro */
+    --muted: #6b7280;
+    --border: #ddd6fe;
+    /* lila claro */
+    --radius: 12px;
+}
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 2.5rem 6%;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ── Header ── */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--morado);
+    border-radius: var(--radius);
+    padding: 1.6rem 2.25rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 20px rgba(55, 48, 163, .3);
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+}
+
+.header-logo {
+    height: 56px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.header-titles h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.header-titles p {
+    font-size: .875rem;
+    color: rgba(255, 255, 255, .7);
+}
+
+/* ── Buttons ── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .65rem 1.3rem;
+    border: none;
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .15s ease;
+}
+
+.btn-primary {
+    background: var(--amarillo);
+    color: var(--text);
+}
+
+.btn-primary:hover {
+    background: #f59e0b;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.btn-secondary:hover {
+    background: var(--bg);
+}
+
+.btn-action {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    transition: .15s ease;
+    font-size: .88rem;
+}
+
+.btn-action.edit:hover {
+    background: var(--azul);
+    color: #fff;
+    border-color: var(--azul);
+}
+
+.btn-action.delete:hover {
+    background: var(--danger);
+    color: #fff;
+    border-color: var(--danger);
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.btn-close:hover {
+    color: var(--danger);
+}
+
+/* ── Loading ── */
+.loading {
+    display: none;
+    text-align: center;
+    padding: 4rem;
+    color: var(--morado);
+    font-weight: 500;
+}
+
+.loading.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* ── Grid ── */
+.attractions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+}
+
+/* ── Card ── */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--morado);
+    border-radius: var(--radius);
+    padding: 1.6rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    transition: .2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(55, 48, 163, .12);
+    transform: translateY(-4px);
+    border-top-color: var(--naranja);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.card-id {
+    font-size: .7rem;
+    color: var(--muted);
+    background: #f0f0f8;
+    padding: .15rem .5rem;
+    border-radius: 4px;
+}
+
+.card-actions {
+    display: flex;
+    gap: .4rem;
+}
+
+/* ── Badges ── */
+.badges {
+    display: flex;
+    gap: .4rem;
+    flex-wrap: wrap;
+    margin-bottom: .5rem;
+}
+
+.badge {
+    padding: .3rem .85rem;
+    border-radius: 20px;
+    font-size: .68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.cat-extrema {
+    background: #fff0e6;
+    color: var(--naranja);
+}
+
+.cat-infantil {
+    background: #fef9ec;
+    color: #b45309;
+}
+
+.cat-familiar {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.cat-acuática {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.cat-temática {
+    background: #fdf4ff;
+    color: #9333ea;
+}
+
+.status-activa {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-mantenimiento {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-fuera {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* ── Toggle ── */
+.card-toggle {
+    padding: .85rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.toggle-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    font-size: .88rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.toggle-switch {
+    position: relative;
+    width: 46px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+.toggle-slider {
+    position: absolute;
+    inset: 0;
+    background: #cbd5e1;
+    border-radius: 24px;
+    transition: .2s;
+    cursor: pointer;
+}
+
+.toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: .2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .2);
+}
+
+.toggle-switch input:checked+.toggle-slider {
+    background: var(--success);
+}
+
+.toggle-switch input:checked+.toggle-slider::before {
+    transform: translateX(22px);
+}
+
+/* ── Card Details ── */
+.card-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding-top: .25rem;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+}
+
+.detail-label {
+    font-size: .72rem;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.detail-value {
+    font-size: .98rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+}
+
+.detail-value i {
+    color: var(--amarillo);
+}
+
+/* ── Empty State ── */
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 4rem;
+    background: var(--card);
+    border: 2px dashed var(--border);
+    border-radius: var(--radius);
+    color: var(--muted);
+}
+
+.empty-state i {
+    font-size: 2.5rem;
+    color: var(--rosa);
+    display: block;
+    margin-bottom: .75rem;
+}
+
+/* ── Info Notes ── */
+.info-notes {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.note-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.6rem 2rem;
+}
+
+.note-box h3 {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: .75rem;
+}
+
+.note-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.note-box li {
+    font-size: .88rem;
+    color: var(--muted);
+    line-height: 1.5;
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+.note-box li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--naranja);
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.note-box li strong {
+    color: var(--text);
+}
+
+.note-warning {
+    border-left: 5px solid var(--naranja);
+}
+
+.note-warning h3 {
+    color: var(--naranja);
+}
+
+.note-tip {
+    border-left: 5px solid var(--azul);
+}
+
+.note-tip h3 {
+    color: var(--morado);
+}
+
+/* ── Modal ── */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 27, 75, .5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: .2s;
+}
+
+.modal-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.modal {
+    background: var(--card);
+    border-radius: var(--radius);
+    width: 100%;
+    max-width: 560px;
+    padding: 2.5rem;
+    box-shadow: 0 24px 48px rgba(55, 48, 163, .2);
+    border-top: 5px solid var(--morado);
+    transition: .2s;
+}
+
+.modal-overlay.hidden .modal {
+    transform: translateY(16px);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.modal-header h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--morado);
+}
+
+/* ── Form ── */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: .85rem;
+    font-weight: 600;
+    margin-bottom: .4rem;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: .75rem 1rem;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    font-family: inherit;
+    font-size: .92rem;
+    color: var(--text);
+    transition: .15s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--morado);
+    box-shadow: 0 0 0 3px rgba(55, 48, 163, .12);
+    background: #fff;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: .75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .header-brand {
+        flex-direction: column;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
